@@ -1,0 +1,5 @@
+Taller - Cardinalidad y Relaciones en POO
+Sistema de Reservas de Hotel
+
+Integrantes:
+Valentina Garcia Pinzon
